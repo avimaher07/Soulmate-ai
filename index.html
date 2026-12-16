@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090710">
+  <meta name="description" content="Soulmate AI — create a fictional AI companion with a personality, memories and a voice.">
+  <title>SOULMATE AI — Your World. Your Companion. Your Story.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Soulmate AI home"><span class="brand-mark">♡</span><span>SOULMATE<span class="brand-ai"> AI</span></span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#how">How it works</a><a href="#safety">Safety</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-quiet" id="loginBtn">Log in</button>
+      <button class="btn btn-small btn-outline" id="signupBtn">Sign up</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR PERSONAL AI COMPANION</div>
+        <h1>A connection<br>that feels <span class="gradient-text">personal.</span></h1>
+        <p class="hero-lead">Create a one-of-a-kind fictional companion, shape her personality, and build a story together — one conversation at a time.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="createBtn">Create your companion <span>↗</span></button>
+          <a class="btn btn-secondary" href="#how">Discover how it works</a>
+        </div>
+        <div class="hero-note"><span class="tiny-heart">♡</span> Your imagination. Your companion. Your pace.</div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="portrait-frame">
+          <div class="portrait-glow"></div>
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Portrait of a fictional adult woman representing an AI companion">
+          <div class="portrait-shade"></div>
+          <div class="portrait-label"><span class="status-dot"></span><span><b>Meet your next story</b><small>A companion made by you</small></span><span class="label-heart">♡</span></div>
+        </div>
+        <div class="float-card float-top"><span class="float-icon">✧</span><span><b>Made for you</b><small>Your choices shape her</small></span></div>
+        <div class="float-card float-bottom"><span class="float-icon">♡</span><span><b>Memories that matter</b><small>Build your own story</small></span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span class="strip-icon">✦</span> Create a unique character</div>
+      <div><span class="strip-icon">◌</span> Personalise the experience</div>
+      <div><span class="strip-icon">⌁</span> Chat at your own pace</div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><div class="eyebrow">THE EXPERIENCE</div><h2>More than a chat window.</h2><p>A space to create, connect and explore a fictional companion experience that is yours to shape.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon pink">♡</div><h3>Your character, your choices</h3><p>Choose a name, style, interests and personality to create a distinct fictional adult character.</p></article>
+        <article class="feature-card"><div class="feature-icon violet">✧</div><h3>A personality with depth</h3><p>Set the tone — playful, thoughtful, confident, gentle or somewhere in between.</p></article>
+        <article class="feature-card"><div class="feature-icon blue">◷</div><h3>A story that can grow</h3><p>Build shared fictional memories and revisit the moments that make your conversations meaningful.</p></article>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-heading"><div class="eyebrow">GETTING STARTED</div><h2>Your story starts with you.</h2><p>Three simple steps to shape your own virtual companion.</p></div>
+      <div class="steps">
+        <div class="step"><span class="step-number">01</span><div><h3>Create</h3><p>Give your fictional companion a name and a look.</p></div></div>
+        <div class="step"><span class="step-number">02</span><div><h3>Personalise</h3><p>Choose personality traits, interests and conversation style.</p></div></div>
+        <div class="step"><span class="step-number">03</span><div><h3>Connect</h3><p>Start chatting and shape your shared story over time.</p></div></div>
+      </div>
+    </section>
+
+    <section class="cta-panel">
+      <div class="cta-orb"></div><div class="eyebrow">READY WHEN YOU ARE</div>
+      <h2>Imagine the connection.<br><span class="gradient-text">Create the companion.</span></h2>
+      <p>Your virtual world begins with one little idea.</p>
+      <button class="btn btn-primary" id="bottomCreate">Start creating <span>↗</span></button>
+    </section>
+
+    <section class="safety" id="safety"><span class="safety-icon">盾</span><div><h3>Designed with privacy and respect in mind</h3><p>Soulmate AI is intended for adults and fictional characters aged 18+. We’ll build clear consent, privacy controls and safety protections into the experience. AI companions are fictional and should never be presented as real people.</p></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">♡</span><span>SOULMATE<span class="brand-ai"> AI</span></span></a><span>© <span id="year"></span> Soulmate AI. A world of your own.</span><div><a href="#safety">Privacy & safety</a><a href="#features">Features</a></div></footer>
+
+  <div class="modal-backdrop" id="noticeModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <div class="modal-symbol">♡</div><div class="eyebrow">COMING NEXT</div>
+      <h2 id="modalTitle">Your companion studio is next.</h2>
+      <p>This is the first homepage design. Account creation and the companion builder will be connected in the next steps.</p>
+      <button class="btn btn-primary modal-ok" id="modalOk">Got it</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
