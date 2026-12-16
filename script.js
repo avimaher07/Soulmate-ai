@@ -1,16 +1,1 @@
-const modal = document.getElementById('noticeModal');
-const openModal = () => { modal.classList.add('show'); modal.setAttribute('aria-hidden','false'); };
-const closeModal = () => { modal.classList.remove('show'); modal.setAttribute('aria-hidden','true'); };
-['createBtn','bottomCreate','loginBtn','signupBtn'].forEach(id => {
-  document.getElementById(id).addEventListener('click', openModal);
-});
-document.getElementById('closeModal').addEventListener('click', closeModal);
-document.getElementById('modalOk').addEventListener('click', closeModal);
-modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
-document.getElementById('year').textContent = new Date().getFullYear();
-document.getElementById('menuToggle').addEventListener('click', () => {
-  document.querySelector('.nav-links').classList.toggle('open');
-});
-document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
-  document.querySelector('.nav-links').classList.remove('open');
-}));
+const $=id=>document.getElementById(id);const ids=['name','age','hair','color','style','mood','language','relation','voice'];function update(){ $('pname').textContent=$('name').value.trim()||'Your companion';$('pmeta').textContent=$('age').value+'+ · '+$('mood').value;$('phair').textContent=$('hair').value+' · '+$('color').value;$('pstyle').textContent=$('style').value;$('pmood').textContent=$('mood').value;}ids.forEach(id=>$(id).addEventListener('input',update));try{const d=JSON.parse(localStorage.getItem('soulmate_character_v1')||'null');if(d)ids.forEach(id=>{if(d[id]!==undefined)$(id).value=d[id]})}catch(e){}update();$('save').addEventListener('click',()=>{const d={};ids.forEach(id=>d[id]=$(id).value);try{localStorage.setItem('soulmate_character_v1',JSON.stringify(d));$('status').textContent='Saved on this device in this browser. Cloud sync is not connected yet.'}catch(e){$('status').textContent='Could not save in this browser.'}});$('reset').addEventListener('click',()=>{ids.forEach(id=>$(id).selectedIndex=0);$('name').value='';localStorage.removeItem('soulmate_character_v1');update();$('status').textContent='Settings reset.'});
